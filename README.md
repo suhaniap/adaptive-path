@@ -21,3 +21,11 @@ Key Features
 1. Curriculum Dependency Mapper: Visualizes subject prerequisites and module flow.
 2. Smart Recommendation Engine: Suggests the next optimal module based on individual mastery levels.
 3. Readiness Prediction: Prevents student frustration by blocking advanced content until foundational mastery is proven.
+
+How to Run:
+
+git clone https://github.com/yourusername/adaptive-path.git
+
+pip install -r requirements.txt
+
+streamlit run app.py
